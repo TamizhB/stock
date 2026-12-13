@@ -502,7 +502,13 @@ def fetch_peers(a: Analysis, symbols: list[str], use_cache=True):
         "count": len(rows),
     }
     if not a.peers["pe_median"] and not a.peers["pb_median"]:
-        a.warnings.append("peer set returned no usable valuation data")
+        a.warnings.append("peer set returned no usable valuation data; falling back to sector medians")
+        # fallback to hard‑coded sector medians so the rest of the pipeline still works
+        base = SECTOR_MEDIANS.get(a.sector, DEFAULT_MEDIANS)
+        a.peers["pe_median"] = base[0]
+        a.peers["pb_median"] = base[1]
+        a.peers["ev_median"] = base[2]
+        a.metrics["reference"] = "sector median"
 
 
 # --------------------------------------------------------------------------
@@ -522,6 +528,8 @@ NEWS_POS = {
     "order", "orders", "wins", "win", "dividend", "bonus", "strong", "growth",
     "rally", "rallies", "soar", "soars", "approval", "approved", "recovery",
     "turnaround", "buyback", "outperform", "higher", "top", "boost",
+    "bonusissue", "stocksplit", "rightsissue", "qip", "preferential", "dividend",
+    "interim", "final", "special", "merger", "demerger", "takeover",
 }
 NEWS_NEG = {
     "fall", "falls", "drop", "drops", "slump", "slumps", "plunge", "plunges",
@@ -530,6 +538,7 @@ NEWS_NEG = {
     "raid", "raids", "insolvency", "pledge", "pledged", "decline", "declines",
     "slip", "slips", "slide", "slides", "warning", "worst", "crash", "selloff",
     "sell-off", "underperform", "lawsuit", "notice", "delay", "stake sale",
+    "haircut", "escrow", "default", "restructuring", "going concern",
 }
 DELIVERY_CACHE = Path(__file__).with_name(".delivery_cache.json")
 
