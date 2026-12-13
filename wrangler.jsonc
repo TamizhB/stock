@@ -1,5 +1,8 @@
 {
+  "name": "stock",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-13",
   "triggers": {
-    "crons": ["0 9 * * *"]
+    "crons": ["30 3 * * *"]
   }
 }
