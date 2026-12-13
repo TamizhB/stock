@@ -1,0 +1,374 @@
+{
+  "ticker": "PCJEWELLER.NS",
+  "name": "PC Jeweller Limited",
+  "sector": "Consumer Cyclical",
+  "industry": "Luxury Goods",
+  "currency": "INR",
+  "generated": "2026-12-13T20:40:35",
+  "last_session": "2026-12-11",
+  "rating": "HOLD",
+  "composite_score": 67.0,
+  "confidence": 0.92,
+  "weights": {
+    "Trend": 0.18,
+    "Momentum": 0.14,
+    "Valuation": 0.18,
+    "Quality": 0.16,
+    "Balance sheet": 0.1,
+    "Analyst view": 0.12,
+    "Risk": 0.12
+  },
+  "sub_scores": {
+    "Trend": 73.4,
+    "Momentum": 70.1,
+    "Valuation": 95.5,
+    "Quality": 31.0,
+    "Balance sheet": 100.0,
+    "Analyst view": null,
+    "Risk": 31.2
+  },
+  "peers": {
+    "symbols": [
+      "TITAN.NS",
+      "KALYANKJIL.NS",
+      "THANGAMAYL.NS",
+      "SENCO.NS",
+      "TBZ.NS"
+    ],
+    "pe_median": 29.022282,
+    "pb_median": 7.5574083,
+    "ev_median": 20.207,
+    "rows": [
+      {
+        "symbol": "TITAN.NS",
+        "name": "TITAN COMPANY LIMITED",
+        "pe": 61.53197,
+        "pb": 23.386179,
+        "ev": 46.183,
+        "mcap": 4269569212416
+      },
+      {
+        "symbol": "KALYANKJIL.NS",
+        "name": "KALYAN JEWELLERS IND LTD",
+        "pe": 44.506134,
+        "pb": 10.713953,
+        "ev": 30.168,
+        "mcap": 712013447168
+      },
+      {
+        "symbol": "THANGAMAYL.NS",
+        "name": "THANGAMAYIL JEWELLERY LTD",
+        "pe": 29.022282,
+        "pb": 7.5574083,
+        "ev": 20.207,
+        "mcap": 113760190464
+      },
+      {
+        "symbol": "SENCO.NS",
+        "name": "SENCO GOLD LIMITED",
+        "pe": 7.8890686,
+        "pb": 1.7886795,
+        "ev": 7.061,
+        "mcap": 48022982656
+      },
+      {
+        "symbol": "TBZ.NS",
+        "name": "TRIB BHIMJI ZAVERI LTD",
+        "pe": 19.01811,
+        "pb": 4.1021028,
+        "ev": 13.05,
+        "mcap": 35737583616
+      }
+    ]
+  },
+  "metrics": {
+    "last_price": 13.86,
+    "day_change_pct": -7.784432,
+    "sma20": 14.647,
+    "sma50": 15.0232,
+    "sma200": 11.06775,
+    "ema21": 14.824845,
+    "rsi14": 40.248151,
+    "macd": -0.040996,
+    "macd_signal": -0.064724,
+    "macd_hist": 0.023728,
+    "atr14": 0.757142,
+    "atr_pct": 5.462786,
+    "px_vs_sma200": 25.228702,
+    "px_vs_sma50": -7.742694,
+    "sma50_vs_sma200": 35.73852,
+    "ann_vol": 56.692219,
+    "sharpe": 0.749131,
+    "sortino": 1.449104,
+    "max_drawdown": -78.430429,
+    "current_drawdown": -27.774887,
+    "beta_info": 0.249,
+    "high_52w": 18.51,
+    "low_52w": 7.57,
+    "pos_52w": 0.574954,
+    "drawdown_from_high": -25.121559,
+    "ret_1m": -12.167301,
+    "ret_3m": 2.514787,
+    "ret_6m": 60.231217,
+    "ret_1y": 34.302326,
+    "ret_3y": 67.01626,
+    "ret_5y": null,
+    "vol_20d": 314732790.5,
+    "vol_60d": 415697795.8,
+    "vol_ratio": 0.757119,
+    "avg_turnover": 4647204849.917961,
+    "beta": 1.046889,
+    "rel_1y": 34.302326,
+    "bench_ret_1m": 2.640066,
+    "bench_ret_3m": 9.675022,
+    "bench_ret_6m": 11.65995,
+    "bench_ret_1y": -0.424084,
+    "bench_ret_3y": 9.459802,
+    "market_cap": 142848786432,
+    "pe": 15.577779,
+    "fwd_pe": null,
+    "pb": 1.470064,
+    "ps": 3.825388,
+    "ev_ebitda": 15.311,
+    "ev_sales": 3.688,
+    "peg": 0.37,
+    "roe": 0.1083,
+    "roa": 0.05973,
+    "op_margin": 0.2399,
+    "net_margin": 0.24001,
+    "gross_margin": 0.26907,
+    "de_ratio": 3.65,
+    "current_ratio": 19.821,
+    "quick_ratio": 1.51,
+    "revenue": 37342298112,
+    "ebitda": 8993699840,
+    "fcf": 1022912512,
+    "total_cash": 785600000,
+    "total_debt": 3394599936,
+    "eps": 0.9,
+    "bvps": 9.537,
+    "rev_growth": 0.278,
+    "eps_growth": 0.619,
+    "div_yield": 0.0,
+    "div_ttm": null,
+    "payout": 0.0,
+    "target_mean": null,
+    "target_high": null,
+    "target_low": null,
+    "rec_mean": null,
+    "rec_key": "none",
+    "n_analysts": null,
+    "target_upside": null,
+    "shares_out": 10188929229,
+    "short_pct_float": null,
+    "next_earnings": null,
+    "earnings_date": null,
+    "peer_pe": 29.022282,
+    "peer_pb": 7.557408,
+    "peer_ev": 20.207,
+    "peer_count": 5,
+    "peer_symbols": "TITAN.NS, KALYANKJIL.NS, THANGAMAYL.NS, SENCO.NS, TBZ.NS",
+    "median_pe": 29.022282,
+    "median_pb": 7.557408,
+    "median_ev": 20.207,
+    "reference": "peer set"
+  },
+  "narrative": [
+    "Rating capped at HOLD: risk score 31/100 with 57% annualised volatility - the screen will not issue a BUY on this risk profile.",
+    "Price holds 25% above its 200-day average - the primary trend is intact.",
+    "Trades at 15.6x TTM earnings vs ~29x peer set (discount of 46%).",
+    "RSI 40 is neutral - no momentum extreme to fade.",
+    "ROE of 10.8% is below the 15% quality bar.",
+    "Debt/equity of 0.04x is comfortable.",
+    "Annualised volatility of 57% means position sizing matters more than the entry price.",
+    "Currently 25% off the 52-week high - recovery is unproven."
+  ],
+  "warnings": [
+    "implausible fwd_pe=0.684 dropped",
+    "flows fetch failed: (slice(None, None, None), slice(-6, None, None))",
+    "tracker render failed: Invalid comparison between dtype=datetime64[s, Asia/Kolkata] and Timestamp"
+  ],
+  "analyst": {
+    "mean_target": null,
+    "high_target": null,
+    "low_target": null,
+    "upside_pct": null,
+    "recommendation_mean": null,
+    "recommendation_key": "none",
+    "n_analysts": null
+  },
+  "forecast": {
+    "assumptions": {
+      "drift_used": 0.1475,
+      "drift_raw": 0.2949,
+      "vol": 0.5406,
+      "sims": 4000,
+      "horizon_days": 252
+    },
+    "terminal_percentiles": {
+      "p05": 6.8944,
+      "p10": 8.177,
+      "p25": 11.2348,
+      "p50": 16.0049,
+      "p75": 23.1556,
+      "p90": 32.0682,
+      "p95": 38.8706,
+      "mean": 18.6881,
+      "p_up": 0.6075,
+      "var95": 0.5026,
+      "worst": 2.4157
+    },
+    "prob_up": 0.6075,
+    "var95": 0.5026,
+    "steps_2m": [
+      {
+        "label": "M1-2",
+        "day": 42,
+        "p10": 10.822,
+        "p50": 14.122,
+        "p90": 19.014,
+        "p_up": 0.533,
+        "ret": 0.0189
+      },
+      {
+        "label": "M3-4",
+        "day": 84,
+        "p10": 9.85,
+        "p50": 14.463,
+        "p90": 21.712,
+        "p_up": 0.552,
+        "ret": 0.0435
+      },
+      {
+        "label": "M5-6",
+        "day": 126,
+        "p10": 9.229,
+        "p50": 14.789,
+        "p90": 24.515,
+        "p_up": 0.5725,
+        "ret": 0.067
+      },
+      {
+        "label": "M7-8",
+        "day": 168,
+        "p10": 8.737,
+        "p50": 15.233,
+        "p90": 27.24,
+        "p_up": 0.5895,
+        "ret": 0.0991
+      },
+      {
+        "label": "M9-10",
+        "day": 210,
+        "p10": 8.435,
+        "p50": 15.806,
+        "p90": 29.457,
+        "p_up": 0.6,
+        "ret": 0.1404
+      },
+      {
+        "label": "M11-12",
+        "day": 252,
+        "p10": 8.177,
+        "p50": 16.005,
+        "p90": 32.068,
+        "p_up": 0.6075,
+        "ret": 0.1548
+      }
+    ],
+    "path_percentiles": {
+      "2026-12-14": {
+        "p10": 13.422,
+        "p25": 13.626,
+        "p50": 13.812,
+        "p75": 14.052,
+        "p90": 14.38
+      },
+      "2027-01-12": {
+        "p10": 11.523,
+        "p25": 12.592,
+        "p50": 13.969,
+        "p75": 15.576,
+        "p90": 17.301
+      },
+      "2027-02-10": {
+        "p10": 10.782,
+        "p25": 12.296,
+        "p50": 14.156,
+        "p75": 16.475,
+        "p90": 19.061
+      },
+      "2027-03-11": {
+        "p10": 10.189,
+        "p25": 11.876,
+        "p50": 14.294,
+        "p75": 17.179,
+        "p90": 20.448
+      },
+      "2027-04-09": {
+        "p10": 9.886,
+        "p25": 11.767,
+        "p50": 14.436,
+        "p75": 17.95,
+        "p90": 21.787
+      },
+      "2027-05-10": {
+        "p10": 9.576,
+        "p25": 11.698,
+        "p50": 14.673,
+        "p75": 18.853,
+        "p90": 23.306
+      },
+      "2027-06-08": {
+        "p10": 9.207,
+        "p25": 11.526,
+        "p50": 14.787,
+        "p75": 19.587,
+        "p90": 24.487
+      },
+      "2027-07-07": {
+        "p10": 8.899,
+        "p25": 11.5,
+        "p50": 15.143,
+        "p75": 20.162,
+        "p90": 26.088
+      },
+      "2027-08-05": {
+        "p10": 8.721,
+        "p25": 11.335,
+        "p50": 15.273,
+        "p75": 20.763,
+        "p90": 27.46
+      },
+      "2027-09-03": {
+        "p10": 8.589,
+        "p25": 11.405,
+        "p50": 15.463,
+        "p75": 21.349,
+        "p90": 28.709
+      },
+      "2027-10-04": {
+        "p10": 8.361,
+        "p25": 11.321,
+        "p50": 15.87,
+        "p75": 22.04,
+        "p90": 29.513
+      },
+      "2027-11-02": {
+        "p10": 8.253,
+        "p25": 11.137,
+        "p50": 15.937,
+        "p75": 22.617,
+        "p90": 30.687
+      },
+      "2027-11-30": {
+        "p10": 8.177,
+        "p25": 11.235,
+        "p50": 16.005,
+        "p75": 23.156,
+        "p90": 32.068
+      }
+    }
+  },
+  "disclaimer": "Educational tool. Not investment advice."
+}

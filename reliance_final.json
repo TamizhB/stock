@@ -1,0 +1,361 @@
+{
+  "ticker": "RELIANCE.NS",
+  "name": "Reliance Industries Limited",
+  "sector": "Energy",
+  "industry": "Oil & Gas Refining & Marketing",
+  "currency": "INR",
+  "generated": "2026-12-13T20:43:06",
+  "last_session": "2026-12-11",
+  "rating": "HOLD",
+  "composite_score": 45.1,
+  "confidence": 0.95,
+  "weights": {
+    "Trend": 0.18,
+    "Momentum": 0.14,
+    "Valuation": 0.18,
+    "Quality": 0.16,
+    "Balance sheet": 0.1,
+    "Analyst view": 0.12,
+    "Risk": 0.12
+  },
+  "sub_scores": {
+    "Trend": 39.0,
+    "Momentum": 45.0,
+    "Valuation": 15.8,
+    "Quality": 30.7,
+    "Balance sheet": 50.0,
+    "Analyst view": 79.2,
+    "Risk": 79.1
+  },
+  "peers": {
+    "symbols": [
+      "ONGC.NS",
+      "IOC.NS",
+      "GAIL.NS",
+      "BPCL.NS"
+    ],
+    "pe_median": 6.911671800000001,
+    "pb_median": 1.0759813,
+    "ev_median": 5.5135000000000005,
+    "rows": [
+      {
+        "symbol": "ONGC.NS",
+        "name": "OIL AND NATURAL GAS CORP.",
+        "pe": 5.5756416,
+        "pb": 0.6886622,
+        "ev": 4.283,
+        "mcap": 2758729269248
+      },
+      {
+        "symbol": "IOC.NS",
+        "name": "INDIAN OIL CORP LTD",
+        "pe": 4.2819242,
+        "pb": 0.8674005,
+        "ev": 3.641,
+        "mcap": 2073986203648
+      },
+      {
+        "symbol": "GAIL.NS",
+        "name": "GAIL (INDIA) LTD",
+        "pe": 10.506249,
+        "pb": 1.3707622,
+        "ev": 8.523,
+        "mcap": 1326325039104
+      },
+      {
+        "symbol": "BPCL.NS",
+        "name": "BHARAT PETROLEUM CORP  LT",
+        "pe": 8.247702,
+        "pb": 1.2845621,
+        "ev": 6.744,
+        "mcap": 1323244191744
+      }
+    ]
+  },
+  "metrics": {
+    "last_price": 1284.699951,
+    "day_change_pct": 0.461362,
+    "sma20": 1350.234991,
+    "sma50": 1273.075996,
+    "sma200": 1314.30429,
+    "ema21": 1326.642958,
+    "rsi14": 39.891922,
+    "macd": 4.467659,
+    "macd_signal": 18.890392,
+    "macd_hist": -14.422733,
+    "atr14": 29.34103,
+    "atr_pct": 2.283882,
+    "px_vs_sma200": -2.252472,
+    "px_vs_sma50": 0.913061,
+    "sma50_vs_sma200": -3.136891,
+    "ann_vol": 22.552934,
+    "sharpe": -0.02843,
+    "sortino": -0.044172,
+    "max_drawdown": -27.175751,
+    "current_drawdown": -18.944933,
+    "beta_info": 0.147,
+    "high_52w": 1584.971802,
+    "low_52w": 1158.0,
+    "pos_52w": 0.296741,
+    "drawdown_from_high": -18.944933,
+    "ret_1m": -3.796621,
+    "ret_3m": -0.787711,
+    "ret_6m": 2.057507,
+    "ret_1y": -16.126863,
+    "ret_3y": 3.351099,
+    "ret_5y": null,
+    "vol_20d": 17034728.15,
+    "vol_60d": 17382198.766667,
+    "vol_ratio": 0.98001,
+    "avg_turnover": 22971781151.123985,
+    "beta": 1.101008,
+    "rel_1y": -16.126863,
+    "bench_ret_1m": 2.640066,
+    "bench_ret_3m": 9.675022,
+    "bench_ret_6m": 11.65995,
+    "bench_ret_1y": -0.424084,
+    "bench_ret_3y": 9.459802,
+    "market_cap": 17385166733312,
+    "pe": 21.17172,
+    "fwd_pe": 17.533356,
+    "pb": 1.840766,
+    "ps": 1.449932,
+    "ev_ebitda": 11.603,
+    "ev_sales": 1.808,
+    "peg": 2.4,
+    "roe": 0.08759,
+    "roa": 0.03898,
+    "op_margin": 0.1122,
+    "net_margin": 0.06848,
+    "gross_margin": 0.31996,
+    "de_ratio": 44.325,
+    "current_ratio": 1.135,
+    "quick_ratio": 0.571,
+    "revenue": 11990330245120,
+    "ebitda": 1868889980928,
+    "fcf": 118661251072,
+    "total_cash": 2603139989504,
+    "total_debt": 5020490137600,
+    "eps": 60.68,
+    "bvps": 697.916,
+    "rev_growth": 0.298,
+    "eps_growth": 0.407,
+    "div_yield": 0.00467,
+    "div_ttm": 6.0,
+    "payout": 0.0989,
+    "target_mean": 1608.0046,
+    "target_high": 1890.0,
+    "target_low": 1280.0,
+    "rec_mean": 1.46429,
+    "rec_key": "strong_buy",
+    "n_analysts": 28,
+    "target_upside": 25.165771,
+    "shares_out": 13532472634,
+    "short_pct_float": null,
+    "next_earnings": 1793354400,
+    "earnings_date": "30 Oct 2026",
+    "peer_pe": 6.911672,
+    "peer_pb": 1.075981,
+    "peer_ev": 5.5135,
+    "peer_count": 4,
+    "peer_symbols": "ONGC.NS, IOC.NS, GAIL.NS, BPCL.NS",
+    "median_pe": 6.911672,
+    "median_pb": 1.075981,
+    "median_ev": 5.5135,
+    "reference": "peer set"
+  },
+  "narrative": [
+    "Price is pinned near its 200-day average - trend has no clear direction.",
+    "Trades at 21.2x TTM earnings vs ~7x peer set (premium of 206%).",
+    "RSI 40 is neutral - no momentum extreme to fade.",
+    "ROE of 8.8% is below the 15% quality bar.",
+    "Debt/equity of 0.44x is comfortable.",
+    "28 analysts see +25% upside to a mean target of Rs 1,608.00."
+  ],
+  "warnings": [
+    "flows fetch failed: (slice(None, None, None), slice(-6, None, None))"
+  ],
+  "analyst": {
+    "mean_target": 1608.0046,
+    "high_target": 1890.0,
+    "low_target": 1280.0,
+    "upside_pct": 25.1657710839962,
+    "recommendation_mean": 1.46429,
+    "recommendation_key": "strong_buy",
+    "n_analysts": 28
+  },
+  "forecast": {
+    "assumptions": {
+      "drift_used": -0.0879,
+      "drift_raw": -0.1759,
+      "vol": 0.242,
+      "sims": 4000,
+      "horizon_days": 252
+    },
+    "terminal_percentiles": {
+      "p05": 799.1638,
+      "p10": 862.4429,
+      "p25": 994.1026,
+      "p50": 1171.1475,
+      "p75": 1377.3648,
+      "p90": 1591.8433,
+      "p95": 1745.983,
+      "mean": 1206.5188,
+      "p_up": 0.347,
+      "var95": 0.3779,
+      "worst": 539.63
+    },
+    "prob_up": 0.347,
+    "var95": 0.3779,
+    "steps_2m": [
+      {
+        "label": "M1-2",
+        "day": 42,
+        "p10": 1119.591,
+        "p50": 1260.884,
+        "p90": 1436.548,
+        "p_up": 0.4265,
+        "ret": -0.0185
+      },
+      {
+        "label": "M3-4",
+        "day": 84,
+        "p10": 1046.618,
+        "p50": 1239.952,
+        "p90": 1494.272,
+        "p_up": 0.4057,
+        "ret": -0.0348
+      },
+      {
+        "label": "M5-6",
+        "day": 126,
+        "p10": 987.127,
+        "p50": 1230.306,
+        "p90": 1524.898,
+        "p_up": 0.401,
+        "ret": -0.0423
+      },
+      {
+        "label": "M7-8",
+        "day": 168,
+        "p10": 938.731,
+        "p50": 1212.325,
+        "p90": 1551.135,
+        "p_up": 0.381,
+        "ret": -0.0563
+      },
+      {
+        "label": "M9-10",
+        "day": 210,
+        "p10": 899.746,
+        "p50": 1186.739,
+        "p90": 1583.866,
+        "p_up": 0.3608,
+        "ret": -0.0763
+      },
+      {
+        "label": "M11-12",
+        "day": 252,
+        "p10": 862.443,
+        "p50": 1171.147,
+        "p90": 1591.843,
+        "p_up": 0.347,
+        "ret": -0.0884
+      }
+    ],
+    "path_percentiles": {
+      "2026-12-14": {
+        "p10": 1262.745,
+        "p25": 1273.544,
+        "p50": 1285.148,
+        "p75": 1293.461,
+        "p90": 1306.364
+      },
+      "2027-01-12": {
+        "p10": 1167.505,
+        "p25": 1215.807,
+        "p50": 1272.202,
+        "p75": 1330.253,
+        "p90": 1393.183
+      },
+      "2027-02-10": {
+        "p10": 1116.523,
+        "p25": 1184.133,
+        "p50": 1261.131,
+        "p75": 1351.572,
+        "p90": 1439.384
+      },
+      "2027-03-11": {
+        "p10": 1077.326,
+        "p25": 1158.602,
+        "p50": 1250.829,
+        "p75": 1359.574,
+        "p90": 1464.469
+      },
+      "2027-04-09": {
+        "p10": 1043.367,
+        "p25": 1132.092,
+        "p50": 1241.271,
+        "p75": 1367.103,
+        "p90": 1492.128
+      },
+      "2027-05-10": {
+        "p10": 1014.836,
+        "p25": 1110.978,
+        "p50": 1235.0,
+        "p75": 1374.022,
+        "p90": 1509.761
+      },
+      "2027-06-08": {
+        "p10": 986.676,
+        "p25": 1092.325,
+        "p50": 1229.474,
+        "p75": 1377.761,
+        "p90": 1525.85
+      },
+      "2027-07-07": {
+        "p10": 964.784,
+        "p25": 1073.087,
+        "p50": 1217.195,
+        "p75": 1379.266,
+        "p90": 1554.118
+      },
+      "2027-08-05": {
+        "p10": 939.1,
+        "p25": 1059.428,
+        "p50": 1211.513,
+        "p75": 1381.88,
+        "p90": 1555.885
+      },
+      "2027-09-03": {
+        "p10": 920.914,
+        "p25": 1040.026,
+        "p50": 1202.469,
+        "p75": 1381.968,
+        "p90": 1573.427
+      },
+      "2027-10-04": {
+        "p10": 899.044,
+        "p25": 1023.349,
+        "p50": 1185.838,
+        "p75": 1383.288,
+        "p90": 1587.937
+      },
+      "2027-11-02": {
+        "p10": 878.091,
+        "p25": 1008.665,
+        "p50": 1176.898,
+        "p75": 1379.235,
+        "p90": 1597.78
+      },
+      "2027-11-30": {
+        "p10": 862.443,
+        "p25": 994.103,
+        "p50": 1171.147,
+        "p75": 1377.365,
+        "p90": 1591.843
+      }
+    }
+  },
+  "disclaimer": "Educational tool. Not investment advice."
+}

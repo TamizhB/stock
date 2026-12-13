@@ -1,0 +1,123 @@
+{
+ "date": "2026-12-13",
+ "baskets": {
+  "TITAN.NS,KALYAN.NS,SENCO.NS,THANGAMAYL.NS,RAJESHEXPO.NS": [
+   {
+    "symbol": "TITAN.NS",
+    "name": "TITAN COMPANY LIMITED",
+    "pe": 61.53197,
+    "pb": 23.386179,
+    "ev": 46.183,
+    "mcap": 4269569212416
+   },
+   {
+    "symbol": "THANGAMAYL.NS",
+    "name": "THANGAMAYIL JEWELLERY LTD",
+    "pe": 29.022282,
+    "pb": 7.5574083,
+    "ev": 20.207,
+    "mcap": 113760190464
+   },
+   {
+    "symbol": "SENCO.NS",
+    "name": "SENCO GOLD LIMITED",
+    "pe": 7.8890686,
+    "pb": 1.7886795,
+    "ev": 7.061,
+    "mcap": 48022982656
+   },
+   {
+    "symbol": "RAJESHEXPO.NS",
+    "name": "RAJESH EXPORTS LTD",
+    "pe": 12.875817,
+    "pb": 0.06769236,
+    "ev": -4.723,
+    "mcap": 11633243136
+   },
+   {
+    "symbol": "KALYAN.NS",
+    "name": "KALYAN.NS",
+    "pe": null,
+    "pb": null,
+    "ev": null,
+    "mcap": null
+   }
+  ],
+  "TITAN.NS,KALYANKJIL.NS,SENCO.NS,THANGAMAYL.NS,TBZ.NS": [
+   {
+    "symbol": "TITAN.NS",
+    "name": "TITAN COMPANY LIMITED",
+    "pe": 61.53197,
+    "pb": 23.386179,
+    "ev": 46.183,
+    "mcap": 4269569212416
+   },
+   {
+    "symbol": "KALYANKJIL.NS",
+    "name": "KALYAN JEWELLERS IND LTD",
+    "pe": 44.506134,
+    "pb": 10.713953,
+    "ev": 30.168,
+    "mcap": 712013447168
+   },
+   {
+    "symbol": "THANGAMAYL.NS",
+    "name": "THANGAMAYIL JEWELLERY LTD",
+    "pe": 29.022282,
+    "pb": 7.5574083,
+    "ev": 20.207,
+    "mcap": 113760190464
+   },
+   {
+    "symbol": "SENCO.NS",
+    "name": "SENCO GOLD LIMITED",
+    "pe": 7.8890686,
+    "pb": 1.7886795,
+    "ev": 7.061,
+    "mcap": 48022982656
+   },
+   {
+    "symbol": "TBZ.NS",
+    "name": "TRIB BHIMJI ZAVERI LTD",
+    "pe": 19.01811,
+    "pb": 4.1021028,
+    "ev": 13.05,
+    "mcap": 35737583616
+   }
+  ],
+  "ONGC.NS,IOC.NS,BPCL.NS,GAIL.NS": [
+   {
+    "symbol": "ONGC.NS",
+    "name": "OIL AND NATURAL GAS CORP.",
+    "pe": 5.5756416,
+    "pb": 0.6886622,
+    "ev": 4.283,
+    "mcap": 2758729269248
+   },
+   {
+    "symbol": "IOC.NS",
+    "name": "INDIAN OIL CORP LTD",
+    "pe": 4.2819242,
+    "pb": 0.8674005,
+    "ev": 3.641,
+    "mcap": 2073986203648
+   },
+   {
+    "symbol": "GAIL.NS",
+    "name": "GAIL (INDIA) LTD",
+    "pe": 10.506249,
+    "pb": 1.3707622,
+    "ev": 8.523,
+    "mcap": 1326325039104
+   },
+   {
+    "symbol": "BPCL.NS",
+    "name": "BHARAT PETROLEUM CORP  LT",
+    "pe": 8.247702,
+    "pb": 1.2845621,
+    "ev": 6.744,
+    "mcap": 1323244191744
+   }
+  ]
+ }
+}
